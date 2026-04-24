@@ -1,0 +1,10 @@
+[project]
+name = "gpx-editor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gpx>=2026.1.0",
+    "gpxplotter>=0.2.12",
+]
